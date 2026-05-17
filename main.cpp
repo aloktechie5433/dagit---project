@@ -7,6 +7,7 @@
 #include "commands/log_command.hpp"
 #include "commands/cat_file_command.hpp"
 #include "commands/write_tree_command.hpp"
+#include "commands/read_tree_command.hpp"
 
 #include "commands/icommand.hpp"
 #include "commands/version_command.hpp"
